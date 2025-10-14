@@ -5,3 +5,4 @@ Frost on the ground.
 People are still swimming in the lake.
 
 On a cold autumn day, a queen opened the castle window and birds flew in.
+Of all shapes and sizes they came flying in, no doubt to partake in the smorgasbord of seeds and bugs in the royal dining hall.
